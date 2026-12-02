@@ -22600,5 +22600,38 @@
 "Closed"
 ],
 "banner": "closed"
+},
+"9916035": {
+"final_state": "Fixed",
+"states": [
+"Fixed",
+"Action scheduled",
+"Fixed"
+],
+"banner": "fixed"
+},
+"10379064": {
+"final_state": "Fixed",
+"states": [
+"Action scheduled",
+"Fixed"
+],
+"banner": "fixed"
+},
+"10386197": {
+"final_state": "Fixed",
+"states": [
+"Action scheduled",
+"Fixed"
+],
+"banner": "fixed"
+},
+"10386213": {
+"final_state": "Fixed",
+"states": [
+"Action scheduled",
+"Fixed"
+],
+"banner": "fixed"
 }
 }
