@@ -22633,5 +22633,27 @@
 "Fixed"
 ],
 "banner": "fixed"
+},
+"10438817": {
+"final_state": "Closed",
+"states": [
+"Closed"
+],
+"banner": "closed"
+},
+"10439425": {
+"final_state": "Closed",
+"states": [
+"Closed"
+],
+"banner": "closed"
+},
+"10444799": {
+"final_state": "No further action",
+"states": [
+"Action scheduled",
+"No further action"
+],
+"banner": "closed"
 }
 }
