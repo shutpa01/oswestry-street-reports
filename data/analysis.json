@@ -1,576 +1,576 @@
 {
- "generated": "2026-12-07T17:39:01.398724+00:00",
- "total": 3653,
+ "generated": "2026-12-08T17:14:46.147820+00:00",
+ "total": 3650,
  "open": 1240,
- "closed": 2413,
+ "closed": 2410,
  "age_buckets": {
-  "< 1 month": 66,
-  "1-3 months": 94,
-  "3-6 months": 163,
+  "< 1 month": 68,
+  "1-3 months": 90,
+  "3-6 months": 165,
   "6-12 months": 444,
   "over 1 year": 473
  },
- "median_days_to_close": 14,
+ "median_days_to_close": 14.0,
  "categories": [
   {
    "category": "Carriageway pothole",
-   "open": 129,
-   "closed": 511,
-   "total": 640,
-   "median_open_age_days": 256
+   "open": 128,
+   "closed": 513,
+   "total": 641,
+   "median_open_age_days": 261.0
   },
   {
    "category": "Other Highways issue",
-   "open": 125,
-   "closed": 156,
-   "total": 281,
-   "median_open_age_days": 432
+   "open": 126,
+   "closed": 158,
+   "total": 284,
+   "median_open_age_days": 426.0
   },
   {
    "category": "Drain blocked",
-   "open": 99,
-   "closed": 156,
-   "total": 255,
-   "median_open_age_days": 273
+   "open": 100,
+   "closed": 154,
+   "total": 254,
+   "median_open_age_days": 264.5
   },
   {
    "category": "Litter Bin - Overflowing",
-   "open": 97,
-   "closed": 35,
+   "open": 98,
+   "closed": 34,
    "total": 132,
-   "median_open_age_days": 249
+   "median_open_age_days": 250.0
   },
   {
    "category": "Fly Tipping",
    "open": 72,
-   "closed": 234,
-   "total": 306,
-   "median_open_age_days": 432.0
+   "closed": 235,
+   "total": 307,
+   "median_open_age_days": 433.0
   },
   {
    "category": "Carriageway surface problem",
    "open": 63,
-   "closed": 145,
-   "total": 208,
-   "median_open_age_days": 215
+   "closed": 144,
+   "total": 207,
+   "median_open_age_days": 216
   },
   {
    "category": "Grass cutting problem",
    "open": 60,
    "closed": 14,
    "total": 74,
-   "median_open_age_days": 175.5
+   "median_open_age_days": 176.5
   },
   {
    "category": "Overgrown Trees/Hedges",
    "open": 48,
    "closed": 99,
    "total": 147,
-   "median_open_age_days": 183.5
+   "median_open_age_days": 184.5
   },
   {
    "category": "Other Street Cleaning",
    "open": 33,
    "closed": 27,
    "total": 60,
-   "median_open_age_days": 186
+   "median_open_age_days": 187
+  },
+  {
+   "category": "Street Light Out",
+   "open": 32,
+   "closed": 103,
+   "total": 135,
+   "median_open_age_days": 74.0
   },
   {
    "category": "Tree problem on an open space",
    "open": 31,
    "closed": 17,
    "total": 48,
-   "median_open_age_days": 209
-  },
-  {
-   "category": "Street Light Out",
-   "open": 31,
-   "closed": 101,
-   "total": 132,
-   "median_open_age_days": 73
+   "median_open_age_days": 210
   },
   {
    "category": "Standing water on the highway",
    "open": 29,
    "closed": 36,
    "total": 65,
-   "median_open_age_days": 366
+   "median_open_age_days": 367
   },
   {
    "category": "Footway surface problem",
    "open": 28,
    "closed": 51,
    "total": 79,
-   "median_open_age_days": 388.5
+   "median_open_age_days": 389.5
   },
   {
    "category": "Sign missing/defective",
-   "open": 27,
-   "closed": 29,
-   "total": 56,
-   "median_open_age_days": 305
+   "open": 26,
+   "closed": 28,
+   "total": 54,
+   "median_open_age_days": 295.5
   },
   {
    "category": "Litter bin problem",
    "open": 20,
    "closed": 19,
    "total": 39,
-   "median_open_age_days": 439.5
+   "median_open_age_days": 440.5
   },
   {
    "category": "Cultivating or Planting on a Verge",
    "open": 19,
    "closed": 13,
    "total": 32,
-   "median_open_age_days": 229
+   "median_open_age_days": 230
   },
   {
    "category": "Litter",
    "open": 18,
    "closed": 25,
    "total": 43,
-   "median_open_age_days": 317.0
+   "median_open_age_days": 318.0
   },
   {
    "category": "Markings missing/defective",
    "open": 17,
    "closed": 19,
    "total": 36,
-   "median_open_age_days": 92
+   "median_open_age_days": 93
   },
   {
    "category": "Tree/Grass/Shrub Problem on a highway/verge",
    "open": 16,
    "closed": 31,
    "total": 47,
-   "median_open_age_days": 554.0
+   "median_open_age_days": 555.0
   },
   {
    "category": "Salt bins replenish",
    "open": 16,
    "closed": 50,
    "total": 66,
-   "median_open_age_days": 336.5
+   "median_open_age_days": 337.0
   },
   {
    "category": "Ditch blocked",
    "open": 12,
    "closed": 4,
    "total": 16,
-   "median_open_age_days": 387.0
+   "median_open_age_days": 388.0
   },
   {
    "category": "Flood",
    "open": 12,
    "closed": 22,
    "total": 34,
-   "median_open_age_days": 341.5
+   "median_open_age_days": 342.5
   },
   {
    "category": "Bollard missing/defective",
    "open": 12,
    "closed": 9,
    "total": 21,
-   "median_open_age_days": 309.5
+   "median_open_age_days": 310.5
   },
   {
    "category": "Dead animal",
    "open": 11,
    "closed": 7,
    "total": 18,
-   "median_open_age_days": 471
+   "median_open_age_days": 472
   },
   {
    "category": "Street name plate problem",
    "open": 11,
    "closed": 7,
    "total": 18,
-   "median_open_age_days": 267
+   "median_open_age_days": 268
   },
   {
    "category": "Abandoned vehicle",
    "open": 10,
-   "closed": 44,
-   "total": 54,
-   "median_open_age_days": 543.0
-  },
-  {
-   "category": "Other Traffic Signals issue",
-   "open": 10,
-   "closed": 17,
-   "total": 27,
-   "median_open_age_days": 323.5
+   "closed": 43,
+   "total": 53,
+   "median_open_age_days": 544.0
   },
   {
    "category": "Footway pothole",
    "open": 9,
    "closed": 34,
    "total": 43,
-   "median_open_age_days": 318
+   "median_open_age_days": 319
   },
   {
    "category": "Leaf clearance",
    "open": 9,
    "closed": 27,
    "total": 36,
-   "median_open_age_days": 391
+   "median_open_age_days": 392
+  },
+  {
+   "category": "Other Traffic Signals issue",
+   "open": 9,
+   "closed": 17,
+   "total": 26,
+   "median_open_age_days": 342
   },
   {
    "category": "Dog fouling",
    "open": 8,
    "closed": 11,
    "total": 19,
-   "median_open_age_days": 630.0
+   "median_open_age_days": 631.0
   },
   {
    "category": "Salt bins new",
    "open": 8,
-   "closed": 37,
-   "total": 45,
-   "median_open_age_days": 335.0
+   "closed": 34,
+   "total": 42,
+   "median_open_age_days": 336.0
   },
   {
    "category": "Sign obscured",
    "open": 8,
    "closed": 12,
    "total": 20,
-   "median_open_age_days": 449.0
+   "median_open_age_days": 450.0
   },
   {
    "category": "Ironwork defective",
    "open": 7,
    "closed": 23,
    "total": 30,
-   "median_open_age_days": 263
+   "median_open_age_days": 264
   },
   {
    "category": "Verge/Visibility problem",
    "open": 7,
    "closed": 13,
    "total": 20,
-   "median_open_age_days": 409
+   "median_open_age_days": 410
   },
   {
    "category": "Illuminated Sign Out",
    "open": 6,
-   "closed": 30,
-   "total": 36,
-   "median_open_age_days": 170.0
+   "closed": 32,
+   "total": 38,
+   "median_open_age_days": 171.0
   },
   {
    "category": "Loose chippings/debris in c/w",
    "open": 6,
    "closed": 13,
    "total": 19,
-   "median_open_age_days": 274.0
+   "median_open_age_days": 274.5
   },
   {
    "category": "Broken glass",
    "open": 6,
    "closed": 2,
    "total": 8,
-   "median_open_age_days": 398.5
+   "median_open_age_days": 399.5
   },
   {
    "category": "Highway Boundary Query",
    "open": 6,
    "closed": 0,
    "total": 6,
-   "median_open_age_days": 420.5
+   "median_open_age_days": 421.5
   },
   {
    "category": "Overgrown weeds/vegetation from neighbouring property",
    "open": 6,
    "closed": 6,
    "total": 12,
-   "median_open_age_days": 300.5
+   "median_open_age_days": 301.5
   },
   {
    "category": "Kerb problem",
    "open": 5,
-   "closed": 15,
-   "total": 20,
-   "median_open_age_days": 292
+   "closed": 14,
+   "total": 19,
+   "median_open_age_days": 293
   },
   {
    "category": "Barrier pedestrian defective",
    "open": 5,
    "closed": 6,
    "total": 11,
-   "median_open_age_days": 476
+   "median_open_age_days": 477
   },
   {
    "category": "Encroachment of the Highways by Trees or Shrubs",
    "open": 4,
    "closed": 29,
    "total": 33,
-   "median_open_age_days": 593.5
+   "median_open_age_days": 594.5
   },
   {
    "category": "Mud on the Highway",
    "open": 4,
    "closed": 7,
    "total": 11,
-   "median_open_age_days": 480.5
+   "median_open_age_days": 481.5
   },
   {
    "category": "Treatment request carriageway",
    "open": 4,
    "closed": 17,
    "total": 21,
-   "median_open_age_days": 335.0
+   "median_open_age_days": 336.0
   },
   {
    "category": "Grass problem",
    "open": 4,
    "closed": 5,
    "total": 9,
-   "median_open_age_days": 332.0
+   "median_open_age_days": 333.0
   },
   {
    "category": "Property flooding issue",
    "open": 4,
    "closed": 3,
    "total": 7,
-   "median_open_age_days": 260.5
+   "median_open_age_days": 261.5
   },
   {
    "category": "Illuminated Bollard Out",
    "open": 4,
    "closed": 0,
    "total": 4,
-   "median_open_age_days": 267.0
+   "median_open_age_days": 268.0
   },
   {
    "category": "Stones/Bollards on the Verge",
    "open": 3,
    "closed": 3,
    "total": 6,
-   "median_open_age_days": 666
+   "median_open_age_days": 667
   },
   {
    "category": "Other winter maintenance",
    "open": 3,
    "closed": 3,
    "total": 6,
-   "median_open_age_days": 670
+   "median_open_age_days": 671
   },
   {
    "category": "Dangerous Tree",
    "open": 3,
    "closed": 12,
    "total": 15,
-   "median_open_age_days": 45
+   "median_open_age_days": 46
   },
   {
    "category": "Treatment request footway",
    "open": 3,
-   "closed": 7,
-   "total": 10,
-   "median_open_age_days": 334
+   "closed": 4,
+   "total": 7,
+   "median_open_age_days": 335
   },
   {
    "category": "Watercourse",
    "open": 3,
    "closed": 5,
    "total": 8,
-   "median_open_age_days": 383
+   "median_open_age_days": 384
   },
   {
    "category": "Play equipment issue",
    "open": 3,
    "closed": 6,
    "total": 9,
-   "median_open_age_days": 430
+   "median_open_age_days": 431
   },
   {
    "category": "Illuminated Sign Damaged",
    "open": 3,
    "closed": 5,
    "total": 8,
-   "median_open_age_days": 523
+   "median_open_age_days": 524
   },
   {
    "category": "Bridge",
    "open": 3,
    "closed": 2,
    "total": 5,
-   "median_open_age_days": 76
+   "median_open_age_days": 77
   },
   {
    "category": "Street Light Damaged",
    "open": 2,
    "closed": 14,
    "total": 16,
-   "median_open_age_days": 46.5
+   "median_open_age_days": 47.5
   },
   {
    "category": "Street Light Day Burning",
    "open": 2,
    "closed": 24,
    "total": 26,
-   "median_open_age_days": 594.5
-  },
-  {
-   "category": "RTC Attendance",
-   "open": 2,
-   "closed": 6,
-   "total": 8,
-   "median_open_age_days": 364.5
+   "median_open_age_days": 595.5
   },
   {
    "category": "Ironwork high/low",
    "open": 2,
    "closed": 8,
    "total": 10,
-   "median_open_age_days": 443.0
+   "median_open_age_days": 444.0
   },
   {
    "category": "Temporary Traffic Light Fault",
    "open": 2,
    "closed": 23,
    "total": 25,
-   "median_open_age_days": 616.0
+   "median_open_age_days": 617.0
   },
   {
    "category": "Damaged equipment",
    "open": 2,
    "closed": 8,
    "total": 10,
-   "median_open_age_days": 342.5
+   "median_open_age_days": 343.5
   },
   {
    "category": "Other Structure",
    "open": 2,
    "closed": 5,
    "total": 7,
-   "median_open_age_days": 455.5
+   "median_open_age_days": 456.5
   },
   {
    "category": "Fuel Spillage",
    "open": 2,
    "closed": 8,
    "total": 10,
-   "median_open_age_days": 428.0
+   "median_open_age_days": 429.0
   },
   {
    "category": "Street Light Flash/Flickering",
    "open": 2,
    "closed": 9,
    "total": 11,
-   "median_open_age_days": 33.5
+   "median_open_age_days": 34.5
   },
   {
    "category": "Barrier vehicular defective",
    "open": 2,
    "closed": 4,
    "total": 6,
-   "median_open_age_days": 437.5
+   "median_open_age_days": 438.5
   },
   {
    "category": "Graffiti",
    "open": 2,
    "closed": 5,
    "total": 7,
-   "median_open_age_days": 406.5
+   "median_open_age_days": 407.5
   },
   {
    "category": "Total failure",
    "open": 2,
    "closed": 7,
    "total": 9,
-   "median_open_age_days": 191.0
+   "median_open_age_days": 192.0
   },
   {
    "category": "Syringes / Needles / Drug related litter",
    "open": 2,
    "closed": 0,
    "total": 2,
-   "median_open_age_days": 291.5
+   "median_open_age_days": 292.5
   },
   {
    "category": "Urination",
    "open": 2,
    "closed": 0,
    "total": 2,
-   "median_open_age_days": 222.0
+   "median_open_age_days": 223.0
   },
   {
    "category": "Street light obscured by tree/hedge/vegetation",
    "open": 2,
    "closed": 0,
    "total": 2,
-   "median_open_age_days": 124.5
+   "median_open_age_days": 125.5
+  },
+  {
+   "category": "RTC Attendance",
+   "open": 1,
+   "closed": 7,
+   "total": 8,
+   "median_open_age_days": 721
   },
   {
    "category": "Lamp(s) out",
    "open": 1,
    "closed": 7,
    "total": 8,
-   "median_open_age_days": 465
+   "median_open_age_days": 466
   },
   {
    "category": "Dog stray",
    "open": 1,
    "closed": 8,
    "total": 9,
-   "median_open_age_days": 251
+   "median_open_age_days": 252
   },
   {
    "category": "Salt / Grit Bin Damaged",
    "open": 1,
    "closed": 11,
    "total": 12,
-   "median_open_age_days": 209
+   "median_open_age_days": 210
   },
   {
    "category": "Flood water that has run off Land",
    "open": 1,
    "closed": 3,
    "total": 4,
-   "median_open_age_days": 363
+   "median_open_age_days": 364
   },
   {
    "category": "Sign dirty",
    "open": 1,
    "closed": 1,
    "total": 2,
-   "median_open_age_days": 52
+   "median_open_age_days": 53
   },
   {
    "category": "Street Lighting Other",
    "open": 1,
    "closed": 14,
    "total": 15,
-   "median_open_age_days": 31
+   "median_open_age_days": 32
   },
   {
    "category": "Illuminated Bollard Top Missing",
    "open": 1,
    "closed": 1,
    "total": 2,
-   "median_open_age_days": 607
+   "median_open_age_days": 608
   },
   {
    "category": "Standing water on land",
    "open": 1,
    "closed": 0,
    "total": 1,
-   "median_open_age_days": 406
+   "median_open_age_days": 407
   },
   {
    "category": "Fly posting",
    "open": 1,
    "closed": 1,
    "total": 2,
-   "median_open_age_days": 97
+   "median_open_age_days": 98
   },
   {
    "category": "Street light timing issue",
    "open": 1,
    "closed": 1,
    "total": 2,
-   "median_open_age_days": 34
+   "median_open_age_days": 35
   },
   {
    "category": "Street Light Door Off",
@@ -687,16 +687,7 @@
  ],
  "roll_of_shame": [
   {
-   "days_open": 727,
-   "title": "Need a no hgv sign or no access to Trefonen sign",
-   "category": "Sign missing/defective",
-   "url": "https://www.fixmystreet.com/report/6842048",
-   "reported": "2024-12-10",
-   "lat": "52.836614",
-   "long": "-3.057044"
-  },
-  {
-   "days_open": 727,
+   "days_open": 728,
    "title": "Following storm, tree falling at 45 degree angle over hedge and over roadway",
    "category": "Tree problem on an open space",
    "url": "https://www.fixmystreet.com/report/6845820",
@@ -705,7 +696,7 @@
    "long": "-3.033531"
   },
   {
-   "days_open": 727,
+   "days_open": 728,
    "title": "Large hanging branch in St Barnabus closed Cemetery",
    "category": "Tree problem on an open space",
    "url": "https://www.fixmystreet.com/report/6845852",
@@ -714,7 +705,7 @@
    "long": "-3.056084"
   },
   {
-   "days_open": 726,
+   "days_open": 727,
    "title": "Tree blocking road",
    "category": "Encroachment of the Highways by Trees or Shrubs",
    "url": "https://www.fixmystreet.com/report/6848364",
@@ -732,7 +723,7 @@
    "long": "-3.080539"
   },
   {
-   "days_open": 723,
+   "days_open": 724,
    "title": "Light over bollards",
    "category": "Illuminated Sign Out",
    "url": "https://www.fixmystreet.com/report/6861618",
@@ -741,7 +732,7 @@
    "long": "-3.046456"
   },
   {
-   "days_open": 721,
+   "days_open": 722,
    "title": "Holbache rd residents illegally blocking the road with cones to reserve parking spaces.",
    "category": "Other Highways issue",
    "url": "https://www.fixmystreet.com/report/6864797",
@@ -750,7 +741,7 @@
    "long": "-3.060386"
   },
   {
-   "days_open": 721,
+   "days_open": 722,
    "title": "Damaged speed limit warning sign",
    "category": "Sign missing/defective",
    "url": "https://www.fixmystreet.com/report/6867343",
@@ -759,7 +750,7 @@
    "long": "-3.065081"
   },
   {
-   "days_open": 721,
+   "days_open": 722,
    "title": "Inadequate footpath and no speed calming measure",
    "category": "Other Highways issue",
    "url": "https://www.fixmystreet.com/report/6867843",
@@ -768,7 +759,7 @@
    "long": "-3.061623"
   },
   {
-   "days_open": 720,
+   "days_open": 721,
    "title": "Building control",
    "category": "RTC Attendance",
    "url": "https://www.fixmystreet.com/report/6869695",
@@ -777,7 +768,7 @@
    "long": "-3.052101"
   },
   {
-   "days_open": 719,
+   "days_open": 720,
    "title": "Broken reflective posts.",
    "category": "Stones/Bollards on the Verge",
    "url": "https://www.fixmystreet.com/report/6877941",
@@ -786,7 +777,7 @@
    "long": "-3.112005"
   },
   {
-   "days_open": 718,
+   "days_open": 719,
    "title": "Drain blocked floods onto adjacent field",
    "category": "Drain blocked",
    "url": "https://www.fixmystreet.com/report/6878499",
@@ -795,7 +786,7 @@
    "long": "-3.094195"
   },
   {
-   "days_open": 718,
+   "days_open": 719,
    "title": "Extra large pot hole in road",
    "category": "Carriageway pothole",
    "url": "https://www.fixmystreet.com/report/6878629",
@@ -804,7 +795,7 @@
    "long": "-3.059608"
   },
   {
-   "days_open": 718,
+   "days_open": 719,
    "title": "Parked across dipped kerb and driveway",
    "category": "Other Highways issue",
    "url": "https://www.fixmystreet.com/report/6880997",
@@ -813,7 +804,7 @@
    "long": "-3.04838"
   },
   {
-   "days_open": 717,
+   "days_open": 718,
    "title": "Lot of slippery leaves over footpath",
    "category": "Leaf clearance",
    "url": "https://www.fixmystreet.com/report/6884875",
@@ -822,7 +813,7 @@
    "long": "-3.022185"
   },
   {
-   "days_open": 716,
+   "days_open": 717,
    "title": "Deterioration of previously reported problem",
    "category": "Footway surface problem",
    "url": "https://www.fixmystreet.com/report/6888074",
@@ -831,7 +822,7 @@
    "long": "-3.01744"
   },
   {
-   "days_open": 714,
+   "days_open": 715,
    "title": "Car blocking driveway access and junction",
    "category": "Other Highways issue",
    "url": "https://www.fixmystreet.com/report/6893471",
@@ -840,7 +831,7 @@
    "long": "-3.048394"
   },
   {
-   "days_open": 713,
+   "days_open": 714,
    "title": "Finishing off",
    "category": "Tree/Grass/Shrub Problem on a highway/verge",
    "url": "https://www.fixmystreet.com/report/6894550",
@@ -849,7 +840,7 @@
    "long": "-3.034344"
   },
   {
-   "days_open": 709,
+   "days_open": 710,
    "title": "Drain blocked on the junction. Rainwater coming out of the drain even when it's not raining. Water running down the road.",
    "category": "Drain blocked",
    "url": "https://www.fixmystreet.com/report/6902700",
@@ -858,7 +849,7 @@
    "long": "-3.096352"
   },
   {
-   "days_open": 709,
+   "days_open": 710,
    "title": "Flooding every time we get heavy rain damaging the road",
    "category": "Ditch blocked",
    "url": "https://www.fixmystreet.com/report/6902935",
@@ -867,7 +858,7 @@
    "long": "-3.125978"
   },
   {
-   "days_open": 708,
+   "days_open": 709,
    "title": "Fallen tree partially blocking footpath",
    "category": "Tree/Grass/Shrub Problem on a highway/verge",
    "url": "https://www.fixmystreet.com/report/6905532",
@@ -876,7 +867,7 @@
    "long": "-3.023153"
   },
   {
-   "days_open": 708,
+   "days_open": 709,
    "title": "B5069 to A5, leaving oswestry",
    "category": "Fly Tipping",
    "url": "https://www.fixmystreet.com/report/6906737",
@@ -885,7 +876,7 @@
    "long": "-3.041991"
   },
   {
-   "days_open": 707,
+   "days_open": 708,
    "title": "Grit Bin Empty",
    "category": "Salt bins replenish",
    "url": "https://www.fixmystreet.com/report/6911921",
@@ -894,7 +885,7 @@
    "long": "-3.070581"
   },
   {
-   "days_open": 707,
+   "days_open": 708,
    "title": "Raise block paving on footpath adjacent to the junction of English Walls and Smithfield Road",
    "category": "Footway surface problem",
    "url": "https://www.fixmystreet.com/report/6912084",
@@ -903,13 +894,22 @@
    "long": "-3.055382"
   },
   {
-   "days_open": 706,
+   "days_open": 707,
    "title": "Drain still blocked after several notifications and two site visits.",
    "category": "Drain blocked",
    "url": "https://www.fixmystreet.com/report/6913216",
    "reported": "2024-12-30",
    "lat": "52.899294",
    "long": "-3.050505"
+  },
+  {
+   "days_open": 706,
+   "title": "Road surface is breaking up",
+   "category": "Carriageway surface problem",
+   "url": "https://www.fixmystreet.com/report/6916668",
+   "reported": "2024-12-31",
+   "lat": "52.855227",
+   "long": "-3.054249"
   }
  ],
  "duplicate_clusters": [
@@ -1042,7 +1042,7 @@
   },
   {
    "count": 7,
-   "open": 2,
+   "open": 1,
    "lat": "52.856415",
    "long": "-3.057748",
    "titles": [
@@ -1340,26 +1340,6 @@
   },
   {
    "count": 5,
-   "open": 0,
-   "lat": "52.862412",
-   "long": "-3.060442",
-   "titles": [
-    "Huge loose debris and no road markings visible",
-    "Loads of deep potholes verh unsafe in dark crossing the road",
-    "Oakhurst Road/Willow Street Junction Lines Faded",
-    "Road surface damaged",
-    "Whole junction needs repainting"
-   ],
-   "urls": [
-    "https://www.fixmystreet.com/report/8110035",
-    "https://www.fixmystreet.com/report/8676039",
-    "https://www.fixmystreet.com/report/8893964",
-    "https://www.fixmystreet.com/report/9307512",
-    "https://www.fixmystreet.com/report/10148602"
-   ]
-  },
-  {
-   "count": 5,
    "open": 1,
    "lat": "52.874422",
    "long": "-3.002635",
@@ -1376,26 +1356,6 @@
     "https://www.fixmystreet.com/report/9125789",
     "https://www.fixmystreet.com/report/9592804",
     "https://www.fixmystreet.com/report/10400132"
-   ]
-  },
-  {
-   "count": 5,
-   "open": 0,
-   "lat": "52.84381",
-   "long": "-3.039769",
-   "titles": [
-    "Lots of massive potholes",
-    "Multiple pot holes at junction",
-    "Pot holes all over the road at junction",
-    "Road surface breaking up at junction",
-    "Very Large Pothole/Surface Issue"
-   ],
-   "urls": [
-    "https://www.fixmystreet.com/report/8887668",
-    "https://www.fixmystreet.com/report/9355849",
-    "https://www.fixmystreet.com/report/9943844",
-    "https://www.fixmystreet.com/report/9980814",
-    "https://www.fixmystreet.com/report/10155334"
    ]
   },
   {
@@ -1452,6 +1412,24 @@
     "https://www.fixmystreet.com/report/7042309",
     "https://www.fixmystreet.com/report/7474171",
     "https://www.fixmystreet.com/report/7933912"
+   ]
+  },
+  {
+   "count": 4,
+   "open": 4,
+   "lat": "52.862627",
+   "long": "-3.055101",
+   "titles": [
+    "Bin full of unbagged dog feces.",
+    "Dogpoo in two bins located on the road between crestwood court and prince st pro",
+    "Drain junc of Crestwood Court and footway to Lorne Street",
+    "To the rear of 30 Prince Street , oswestry , opposite Crestwell court flats"
+   ],
+   "urls": [
+    "https://www.fixmystreet.com/report/6923082",
+    "https://www.fixmystreet.com/report/7443750",
+    "https://www.fixmystreet.com/report/7487939",
+    "https://www.fixmystreet.com/report/10472188"
    ]
   },
   {
@@ -1779,6 +1757,24 @@
   {
    "count": 4,
    "open": 0,
+   "lat": "52.862412",
+   "long": "-3.060442",
+   "titles": [
+    "Huge loose debris and no road markings visible",
+    "Loads of deep potholes verh unsafe in dark crossing the road",
+    "Oakhurst Road/Willow Street Junction Lines Faded",
+    "Whole junction needs repainting"
+   ],
+   "urls": [
+    "https://www.fixmystreet.com/report/8110035",
+    "https://www.fixmystreet.com/report/8676039",
+    "https://www.fixmystreet.com/report/9307512",
+    "https://www.fixmystreet.com/report/10148602"
+   ]
+  },
+  {
+   "count": 4,
+   "open": 0,
    "lat": "52.860978",
    "long": "-3.030895",
    "titles": [
@@ -1846,24 +1842,6 @@
     "https://www.fixmystreet.com/report/8712366",
     "https://www.fixmystreet.com/report/8718147",
     "https://www.fixmystreet.com/report/9356325"
-   ]
-  },
-  {
-   "count": 4,
-   "open": 1,
-   "lat": "52.857673",
-   "long": "-3.05515",
-   "titles": [
-    "Deep pot hole in Smithfield Road (Report 1 of 5)",
-    "Huge pothole in the road",
-    "Large deep pothole",
-    "MASSIVE potholes now all along Smithfield Road Oswestry SY11 2EL"
-   ],
-   "urls": [
-    "https://www.fixmystreet.com/report/8630506",
-    "https://www.fixmystreet.com/report/8837457",
-    "https://www.fixmystreet.com/report/8933902",
-    "https://www.fixmystreet.com/report/8943844"
    ]
   },
   {
@@ -1954,6 +1932,24 @@
   },
   {
    "count": 4,
+   "open": 0,
+   "lat": "52.843833",
+   "long": "-3.039825",
+   "titles": [
+    "Lots of massive potholes",
+    "Multiple pot holes at junction",
+    "Road surface breaking up at junction",
+    "Very Large Pothole/Surface Issue"
+   ],
+   "urls": [
+    "https://www.fixmystreet.com/report/9355849",
+    "https://www.fixmystreet.com/report/9943844",
+    "https://www.fixmystreet.com/report/9980814",
+    "https://www.fixmystreet.com/report/10155334"
+   ]
+  },
+  {
+   "count": 4,
    "open": 4,
    "lat": "52.864652",
    "long": "-3.053319",
@@ -1969,7 +1965,7 @@
   },
   {
    "count": 4,
-   "open": 4,
+   "open": 3,
    "lat": "52.862755",
    "long": "-3.057868",
    "titles": [
@@ -2016,6 +2012,22 @@
     "https://www.fixmystreet.com/report/6853641",
     "https://www.fixmystreet.com/report/6969651",
     "https://www.fixmystreet.com/report/7795906"
+   ]
+  },
+  {
+   "count": 3,
+   "open": 1,
+   "lat": "52.857613",
+   "long": "-3.055012",
+   "titles": [
+    "Deep potholes along this stretch of road",
+    "Pot hole next to drop kerb my entrance to M&S Oswestry",
+    "Uneven pavement"
+   ],
+   "urls": [
+    "https://www.fixmystreet.com/report/6855916",
+    "https://www.fixmystreet.com/report/8458132",
+    "https://www.fixmystreet.com/report/8933934"
    ]
   },
   {
@@ -2100,22 +2112,6 @@
   },
   {
    "count": 3,
-   "open": 3,
-   "lat": "52.862627",
-   "long": "-3.055101",
-   "titles": [
-    "Bin full of unbagged dog feces.",
-    "Dogpoo in two bins located on the road between crestwood court and prince st pro",
-    "To the rear of 30 Prince Street , oswestry , opposite Crestwell court flats"
-   ],
-   "urls": [
-    "https://www.fixmystreet.com/report/6923082",
-    "https://www.fixmystreet.com/report/7443750",
-    "https://www.fixmystreet.com/report/7487939"
-   ]
-  },
-  {
-   "count": 3,
    "open": 1,
    "lat": "52.853777",
    "long": "-3.047996",
@@ -2128,6 +2124,22 @@
     "https://www.fixmystreet.com/report/6923467",
     "https://www.fixmystreet.com/report/7491255",
     "https://www.fixmystreet.com/report/9693410"
+   ]
+  },
+  {
+   "count": 3,
+   "open": 0,
+   "lat": "52.85758",
+   "long": "-3.059046",
+   "titles": [
+    "Potholes & Road surface issue",
+    "Standind water to entrance of Lakehome",
+    "Various potholes in road"
+   ],
+   "urls": [
+    "https://www.fixmystreet.com/report/6940634",
+    "https://www.fixmystreet.com/report/8884561",
+    "https://www.fixmystreet.com/report/9656590"
    ]
   },
   {
@@ -2516,22 +2528,6 @@
   },
   {
    "count": 3,
-   "open": 2,
-   "lat": "52.890286",
-   "long": "-3.038604",
-   "titles": [
-    "Drain full of debris",
-    "Drain full of debris and rubbish",
-    "Large pothole Unavoidable"
-   ],
-   "urls": [
-    "https://www.fixmystreet.com/report/7675463",
-    "https://www.fixmystreet.com/report/7675482",
-    "https://www.fixmystreet.com/report/8891917"
-   ]
-  },
-  {
-   "count": 3,
    "open": 1,
    "lat": "52.844007",
    "long": "-3.105408",
@@ -2836,15 +2832,17 @@
   {
    "count": 3,
    "open": 0,
-   "lat": "52.866332",
-   "long": "-3.046906",
+   "lat": "52.86427",
+   "long": "-3.052351",
    "titles": [
-    "Grit bin SY11 1EX"
+    "Big pile of loose dog poo on footpath",
+    "Grit bin sy11 1du",
+    "Salt/grit bin empty"
    ],
    "urls": [
-    "https://www.fixmystreet.com/report/8634056",
-    "https://www.fixmystreet.com/report/8637430",
-    "https://www.fixmystreet.com/report/8693770"
+    "https://www.fixmystreet.com/report/8656604",
+    "https://www.fixmystreet.com/report/8823951",
+    "https://www.fixmystreet.com/report/9598563"
    ]
   },
   {
@@ -2897,22 +2895,6 @@
   },
   {
    "count": 3,
-   "open": 0,
-   "lat": "52.844691",
-   "long": "-3.058276",
-   "titles": [
-    "Pot hole on entrance to St Anne\u2019s Drive",
-    "Road surface crumbling away",
-    "Unathorised signage"
-   ],
-   "urls": [
-    "https://www.fixmystreet.com/report/8840476",
-    "https://www.fixmystreet.com/report/8870476",
-    "https://www.fixmystreet.com/report/10322145"
-   ]
-  },
-  {
-   "count": 3,
    "open": 1,
    "lat": "52.866494",
    "long": "-3.045879",
@@ -2941,6 +2923,21 @@
     "https://www.fixmystreet.com/report/8875886",
     "https://www.fixmystreet.com/report/8875975",
     "https://www.fixmystreet.com/report/8911794"
+   ]
+  },
+  {
+   "count": 3,
+   "open": 0,
+   "lat": "52.857643",
+   "long": "-3.055116",
+   "titles": [
+    "Multiple deep potholes in the road",
+    "Pavement Pothole"
+   ],
+   "urls": [
+    "https://www.fixmystreet.com/report/8934845",
+    "https://www.fixmystreet.com/report/9554917",
+    "https://www.fixmystreet.com/report/9554928"
    ]
   },
   {
