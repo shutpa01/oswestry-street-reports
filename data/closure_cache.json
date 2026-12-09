@@ -22792,5 +22792,83 @@
 "Fixed"
 ],
 "banner": "fixed"
+},
+"9441228": {
+"final_state": "Fixed",
+"states": [
+"Action scheduled",
+"Fixed"
+],
+"banner": "fixed"
+},
+"9441300": {
+"final_state": "Fixed",
+"states": [
+"Action scheduled",
+"Fixed"
+],
+"banner": "fixed"
+},
+"10321345": {
+"final_state": "Fixed",
+"states": [
+"Action scheduled",
+"Fixed"
+],
+"banner": "fixed"
+},
+"10440703": {
+"final_state": "Fixed",
+"states": [
+"Action scheduled",
+"Fixed",
+"Action scheduled",
+"Fixed"
+],
+"banner": "fixed"
+},
+"10460276": {
+"final_state": "Fixed",
+"states": [
+"Action scheduled",
+"Fixed"
+],
+"banner": "fixed"
+},
+"10473122": {
+"final_state": "Closed",
+"states": [
+"Closed"
+],
+"banner": "closed"
+},
+"10473283": {
+"final_state": "Closed",
+"states": [
+"Closed"
+],
+"banner": "closed"
+},
+"10473452": {
+"final_state": "Closed",
+"states": [
+"Action scheduled",
+"Closed"
+],
+"banner": "closed"
+},
+"10473459": {
+"final_state": "Closed",
+"states": [
+"Closed"
+],
+"banner": "closed"
+},
+"10473580": {
+"final_state": "Closed",
+"states": [
+"Closed"
+],
+"banner": "closed"
 }
 }
