@@ -23027,5 +23027,12 @@
 "Fixed"
 ],
 "banner": "fixed"
+},
+"10515930": {
+"final_state": "Internal referral",
+"states": [
+"Internal referral"
+],
+"banner": "closed"
 }
 }
