@@ -23034,5 +23034,21 @@
 "Internal referral"
 ],
 "banner": "closed"
+},
+"9118582": {
+"final_state": "Fixed",
+"states": [
+"Action scheduled",
+"Fixed"
+],
+"banner": "fixed"
+},
+"10362115": {
+"final_state": "Fixed",
+"states": [
+"Action scheduled",
+"Fixed"
+],
+"banner": "fixed"
 }
 }
